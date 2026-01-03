@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        background-color: bisque;
+        font-family: "Barlow", sans-serif;
+        font-style: bold;
+        font-weight: 600;
+      }
+      img {   
+        height: 150px;
+        width: 150px;
+      }
+      ul {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+      }
+      .hero {
+        width: 100%;
+        height: 350px;
+        background-image: url("pexels-chevanon-302899.jpg");
+        background-size: cover;
+        background-position: center;
+        position: relative;
+      }
+      .content {
+        display: flex;
+        flex-direction: column;
+        color: white;
+        align-items: center;
+        justify-items: center;
+        justify-content: center;
+      }
+
+      .section3 h1,
+      .section3 p {
+        margin-top: 30px;
+        text-align: center;
+      }
+
+      .section4 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        margin-top: 80px;
+        flex-wrap: wrap;
+      }
+
+      .section4 div {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 200px;
+        aspect-ratio: 1 / 1;
+        border-radius: 10px;
+        background-size: cover;
+        background-position: center;
+        font-size: 0.9pc;
+        color: white;
+        text-align: center;
+      }
+
+      .img1 {
+        background-image: url(pexels-foodphotography-18794175.jpg);
+      }
+      .img2 {
+        background-image: url(americano.jpg);
+      }
+      .img3 {
+        background-image: url(cappacuino.jpg);
+      }
+
+      @media (min-width: 1024px) {
+        ul {
+          display: flex;
+          align-items: center;
+          flex-direction: row;
+          justify-content: space-evenly;
+        }
+        
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <ul>
+        <li><img src="logo.png" alt="" height="30px" /></li>
+        <li>Home</li>
+        <li>about</li>
+        <li>contact us</li>
+        <li>Ratings</li>
+        <li>Stores near me</li>
+      </ul>
+    </nav>
+    <div class="hero">
+      <div class="content">
+        <h3>FRESHLY ROASTED</h3>
+        <h1>COFFEE</h1>
+        <button>Shop now</button>
+      </div>
+    </div>
+
+    <div class="section3">
+      <h1>TOP CATEGORIES</h1>
+      <p>Explore The Recent Most Bought Drinks This Week</p>
+      <div class="section4">
+        <div class="img1">
+          <h1>Coffee Matcha</h1>
+          <p>View More</p>
+        </div>
+        <div class="img2">
+          <h1>Coffee Americano</h1>
+          <p>View More</p>
+        </div>
+        <div class="img3">
+          <h1>Coffee Cappuccino</h1>
+          <p>View More</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
